@@ -1,0 +1,15 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  host: localhost
+  username: postgres
+  password: WooZah17
+  pool: 5
+
+development:
+  <<: *default
+  database: todo_app_development
+
+test:
+  <<: *default
+  database: todo_app_test
